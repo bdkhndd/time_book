@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "898284738344",
+    "project_id": "onesignalpushnotificatio-5070d",
+    "storage_bucket": "onesignalpushnotificatio-5070d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898284738344:android:53e82cdd0dabf780d2a21d",
+        "android_client_info": {
+          "package_name": "com.maclhin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAX0WeiN2UfYbsYcl3Z2ONEMcEXDhOR1_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

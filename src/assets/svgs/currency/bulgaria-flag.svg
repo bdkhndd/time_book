@@ -1,0 +1,12 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_709_17826)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M31.0886 21.333H0.9104C3.10679 27.5474 9.03322 31.9997 15.9995 31.9997C22.9658 31.9997 28.8922 27.5474 31.0886 21.333Z" fill="#E94B35"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.910402 21.3337H31.0886C31.6782 19.6655 31.999 17.8704 31.999 16.0003C31.999 14.1303 31.6782 12.3351 31.0886 10.667H0.910402C0.320813 12.3351 0 14.1303 0 16.0003C0 17.8704 0.320812 19.6655 0.910402 21.3337Z" fill="#1AAF5D"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.9104 10.6667H31.0886C28.8922 4.45231 22.9658 0 15.9995 0C9.03322 0 3.10679 4.45231 0.9104 10.6667Z" fill="#F2F2F9"/>
+</g>
+<defs>
+<clipPath id="clip0_709_17826">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>
